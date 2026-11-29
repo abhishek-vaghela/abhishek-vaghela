@@ -8,8 +8,12 @@
 
 📍 Gandhinagar, Gujarat, India
 
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github)](https://github.com/abhishek-vaghela)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:abhishek vaghela4141@gmail.com)
+<a href="https://github.com/abhishek-vaghela">
+<img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+<a href="mailto:abhishek vaghela4141@gmail.com">
+<img src="https://img.shields.io/badge/EMAIL-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+</a>
 
 </div>
 
@@ -29,31 +33,36 @@ Computer Engineering student with a passion for software development and modern 
 
 ## ⚡ &nbsp; TECHNICAL ARSENAL
 
-**01 / Programming Languages**
+<div align="center">
 
-<img src="https://skillicons.dev/icons?i=python,typescript,javascript" />
+### PROGRAMMING LANGUAGES
 
-**02 / Frontend Development**
+<img src="https://skillicons.dev/icons?i=python,typescript,javascript&theme=dark" />
 
-<img src="https://skillicons.dev/icons?i=html,css,react,nextjs" />
+### FRONTEND DEVELOPMENT
 
-**03 / Backend Development**
+<img src="https://skillicons.dev/icons?i=html,css,react,nextjs&theme=dark" />
 
-<img src="https://skillicons.dev/icons?i=nodejs,express,nestjs" />
+### BACKEND DEVELOPMENT
 
-**04 / Database & Infrastructure**
+<img src="https://skillicons.dev/icons?i=nodejs,express,nestjs&theme=dark" />
 
-<img src="https://skillicons.dev/icons?i=postgres,firebase,redis,docker" />
+### DATABASE & INFRASTRUCTURE
 
-**05 / Developer Tools**
+<img src="https://skillicons.dev/icons?i=postgres,firebase,redis,docker&theme=dark" />
 
-<img src="https://skillicons.dev/icons?i=git,github,vscode,vite,npm" />
+### DEVELOPER TOOLS
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode,vite,npm&theme=dark" />
+
+</div>
 
 ---
 
 ## 🚀 &nbsp; SELECTED PROJECTS
 
 ### 01. DEBT MANAGER
+
 **Personal Finance Management Application**
 
 A web application designed to organize money lent and borrowed, manage transactions, and keep financial records in one place.
@@ -65,6 +74,7 @@ A web application designed to organize money lent and borrowed, manage transacti
 ---
 
 ### 02. OPSMIND
+
 **Backend & Infrastructure Development**
 
 A development project focused on backend architecture, database integration, caching, and containerized infrastructure.
@@ -75,48 +85,56 @@ A development project focused on backend architecture, database integration, cac
 
 ---
 
-## 📊 &nbsp; GITHUB ANALYTICS
+## 🏆 &nbsp; CERTIFICATIONS
 
 <div align="center">
 
-<img width="48%" src="https://github-readme-stats.vercel.app/api?username=abhishek-vaghela&show_icons=true&theme=tokyonight&hide_border=true" />
+<img src="https://img.shields.io/badge/GOOGLE-4285F4?style=for-the-badge&logo=google&logoColor=white" />
 
-<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=abhishek-vaghela&layout=compact&theme=tokyonight&hide_border=true" />
+**Google Analytics Certification**
 
 <br/>
 
-<img width="70%" src="https://streak-stats.demolab.com?user=abhishek-vaghela&theme=tokyonight&hide_border=true" />
+<img src="https://img.shields.io/badge/GOOGLE_ADS-4285F4?style=for-the-badge&logo=googleads&logoColor=white" />
+
+**Google Ads Apps Certification**
+
+<br/>
+
+<img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white" />
+
+**AWS Cloud Practitioner Essentials**
+
+<br/>
+
+<img src="https://img.shields.io/badge/HP_LIFE-0096D6?style=for-the-badge&logo=hp&logoColor=white" />
+
+**AI for Business Professionals**
 
 </div>
 
 ---
 
-## 🏆 &nbsp; CERTIFICATIONS
-
-| CERTIFICATION | ISSUED BY |
-|:---|:---:|
-| Google Analytics Certification | Google |
-| Google Ads Apps Certification | Google |
-| AWS Cloud Practitioner Essentials | AWS |
-| AI for Business Professionals | HP LIFE |
-
----
-
-## 🤝 &nbsp; LET'S CONNECT
+## 🌐 &nbsp; CONNECT WITH ME
 
 <div align="center">
 
-<a href="https://github.com/abhishek-vaghela">
-<img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github" />
+<a href="YOUR_INSTAGRAM_URL">
+<img src="https://cdn.simpleicons.org/instagram/E4405F" width="35" alt="Instagram" />
 </a>
-<a href="mailto:abhishek vaghela4141@gmail.com">
-<img src="https://img.shields.io/badge/EMAIL-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+&nbsp;&nbsp;&nbsp;
+<a href="mailto:abhishekvaghela4141@gmail.com">
+<img src="https://cdn.simpleicons.org/gmail/EA4335" width="35" alt="Gmail" />
+</a>
+&nbsp;&nbsp;&nbsp;
+<a href="YOUR_LINKEDIN_URL">
+<img src="https://cdn.simpleicons.org/linkedin/0A66C2" width="35" alt="LinkedIn" />
 </a>
 
 <br/><br/>
 
-### BUILDING. LEARNING. EVOLVING.
+### LET'S BUILD SOMETHING AMAZING.
 
-<sub>Thanks for visiting my profile. Have a great day! ✨</sub>
+<sub>Always open to learning, opportunities and collaborations. ✨</sub>
 
 </div>
