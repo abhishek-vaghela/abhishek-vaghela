@@ -1,115 +1,131 @@
+ <div align="center">
 
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=220&section=header&text=ABHISHEK%20VAGHELA&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=SOFTWARE%20DEVELOPER%20%7C%20FULL%20STACK%20DEVELOPER&descSize=15&descAlignY=58&animation=fadeIn" width="100%" />
 
-## 👋 Hi, I’m Abhishek
+<a href="https://git.io/typing-svg">
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Building+Modern+Web+Applications;Python+%7C+TypeScript+%7C+JavaScript;Learning+%26+Building+Every+Day" alt="Typing SVG" />
+</a>
 
-I’m a **Backend Developer** passionate about building **scalable, clean, and reliable systems**.
+<br/>
 
-- 💻 Backend: **APIs, Databases, Architecture**
-- 🌱 Learning **System Design & Cloud**
-- 🚀 Building ****
-- 🤝 Open to **Open Source & Startup roles**
-- 💬 Ask me about **Python, Node.js**
-- 📫 **abhishekvaghela4141@gmail.com**
-- ⚡ Fun fact: *I enjoy debugging more than coding*
+<a href="https://github.com/abhishek-vaghela">
+<img src="https://komarev.com/ghpvc/?username=abhishek-vaghela&style=for-the-badge&color=blueviolet" />
+</a>
 
----
-
-## 🛠 Tech Stack
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,nodejs,js,django,react,mongodb,git,github,docker,linux,aws&theme=dark"/>
-</p>
+</div>
 
 ---
 
-## 📊 GitHub Analytics (FIXED & STABLE)
+## 👨‍💻 ABOUT ME
 
-### ✅ Profile Stats
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=abhishek-vaghela&show_icons=true&theme=react&hide_border=true&cache_seconds=1800" />
-</p>
-
-### ✅ Contribution Streak
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=abhishek-vaghela&theme=react&hide_border=true" />
-</p>
-
-### ✅ Top Languages
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=abishek-vaghela&layout=compact&theme=react&hide_border=true&cache_seconds=1800" />
-</p>
-
----
-
-## 🏆 Achievements (2024)
-
-<p align="left">
-  <img src="https://github.com/abhishek-vaghela/abhishek-vaghela/blob/main/NewRelic1.png" width="120"/>
-  <img src="https://github.com/abhishek-vaghela/abhishek-vaghela/blob/main/NewRelic2.png" width="120"/>
-  <img src="https://github.com/abhishek-vaghela/Yabhishek-vaghela/blob/main/Oracle1.png" width="180"/>
-</p>
+```yaml
+name: Abhishek Vaghela
+role: Software Developer
+location: Gandhinagar, Gujarat, India
+education: Computer Engineering
+interests:
+  - Full-Stack Development
+  - Backend Engineering
+  - Database Management
+  - Problem Solving
+currently_learning: Modern Web Technologies
+goal: Building useful and scalable applications
+```
 
 ---
 
-## 🌐 Connect With Me
+## ⚡ TECH STACK
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/yash-gajjar/"><img src="https://skillicons.dev/icons?i=linkedin"/></a>
-  <!-- <a href="https://leetcode.com/yashgajjar17/"><img src="https://skillicons.dev/icons?i=leetcode"/></a> -->
-  <a href="https://instagram.com/yash_gajjar_7017"><img src="https://skillicons.dev/icons?i=instagram"/></a>
-  <!-- <a href="https://www.youtube.com/@codinghacker007"><img src="https://skillicons.dev/icons?i=youtube"/></a>
-  <a href="https://codepen.io/yashgajjar7017"><img src="https://skillicons.dev/icons?i=codepen"/></a> -->
-</p>
+<div align="center">
 
----
+### Languages
+<img src="https://skillicons.dev/icons?i=python,typescript,javascript,html,css" />
 
+### Frontend & Backend
+<img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,express,nestjs" />
 
-<!-- <img src="https://github.com/YashGajjar7017/Resume/blob/main/resume_26-1-25.jpg" width="100%" /> -->
+### Database & Infrastructure
+<img src="https://skillicons.dev/icons?i=postgres,firebase,redis,docker" />
 
----
+### Development Tools
+<img src="https://skillicons.dev/icons?i=git,github,vscode,vite,npm" />
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=yashgajjar7017&label=Profile%20Views&color=00e5ff&style=flat"/><br>
-## 🚦 Cloud & Integration Status
-
-![Code Coverage](https://img.shields.io/badge/Code%20Coverage-passing-brightgreen?style=for-the-badge)
-![Azure EXO](https://img.shields.io/badge/AzureCloud%20EXO-passing-brightgreen?style=for-the-badge)
-![Azure O365](https://img.shields.io/badge/AzureCloud%20O365-failing-red?style=for-the-badge)
-![Azure OD](https://img.shields.io/badge/AzureCloud%20OD-passing-brightgreen?style=for-the-badge)
-![Azure PP](https://img.shields.io/badge/AzureCloud%20PP-failing-red?style=for-the-badge)
-![Azure SC](https://img.shields.io/badge/AzureCloud%20SC-passing-brightgreen?style=for-the-badge)
-![Azure SPO](https://img.shields.io/badge/AzureCloud%20SPO-failing-red?style=for-the-badge)
-![Azure Teams](https://img.shields.io/badge/AzureCloud%20TEAMS-passing-brightgreen?style=for-the-badge)
-
-![AAD](https://img.shields.io/badge/Global%20Integration%20AAD-passing-brightgreen?style=for-the-badge)
-![EXO](https://img.shields.io/badge/Global%20Integration%20EXO-passing-brightgreen?style=for-the-badge)
-![INTUNE](https://img.shields.io/badge/Global%20Integration%20INTUNE-failing-red?style=for-the-badge)
-
-![Unit Tests](https://img.shields.io/badge/Unit%20Tests-passing-brightgreen?style=for-the-badge)
-
-</p><br>
-
-🖤 Looks **hardcore DevOps**
-🖤 Very readable
-🖤 Recruiters love this
+</div>
 
 ---
 
-## 🏆 RECOMMENDED COMBO (WHAT I’D USE)
+## 🚀 FEATURED PROJECTS
 
-✔ **Badges (Option 2)** for visual impact  
-✔ **Terminal block (Option 3)** below it  
-✔ Upgrade to **Option 1** later when pipelines exist
+<div align="center">
+
+<a href="YOUR_DEBT_MANAGER_REPOSITORY_URL">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=abhishek-vaghela&repo=YOUR_DEBT_MANAGER_REPOSITORY_NAME&theme=tokyonight&hide_border=true" />
+</a>
+
+<a href="YOUR_OPSMIND_REPOSITORY_URL">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=abhishek-vaghela&repo=YOUR_OPSMIND_REPOSITORY_NAME&theme=tokyonight&hide_border=true" />
+</a>
+
+</div>
+
+**01 — Debt Manager**
+
+A web application for managing money lent and borrowed, tracking transactions, and organizing financial records.
+
+`React / Next.js` `Node.js` `Express.js` `Firebase`
+
+**02 — OpsMind**
+
+A backend and infrastructure-focused development project.
+
+`TypeScript` `NestJS` `PostgreSQL` `Redis` `Docker Compose`
 
 ---
 
-## 🚀 Want me to:
-- Convert this into a **single animated SVG**
-- Match it with your **current README theme**
-- Make **real GitHub Actions workflows**
-- Turn it into a **GIF dashboard**
+## 📊 GITHUB ANALYTICS
 
-Say the word 😎
-<br><hr>
+<div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=gradient&height=90&section=footer"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=abhishek-vaghela&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=abhishek-vaghela&layout=compact&theme=tokyonight&hide_border=true" />
+
+<img width="70%" src="https://streak-stats.demolab.com?user=abhishek-vaghela&theme=tokyonight&hide_border=true" />
+
+</div>
+
+---
+
+## 🏆 CERTIFICATIONS
+
+<div align="center">
+
+| Certification | Provider |
+|:---|:---:|
+| Google Analytics Certification | Google |
+| Google Ads Apps Certification | Google |
+| AWS Cloud Practitioner Essentials | AWS |
+| AI for Business Professionals | HP LIFE |
+
+</div>
+
+---
+
+## 🤝 CONNECT WITH ME
+
+<div align="center">
+
+<a href="https://github.com/abhishek-vaghela">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+<a href="mailto:abhishek vaghela4141@gmail.com">
+<img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+</a>
+
+<br/><br/>
+
+### ✨ Building • Learning • Creating
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=100&section=footer" width="100%" />
+
+</div>
