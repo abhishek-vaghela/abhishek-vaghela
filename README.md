@@ -1,94 +1,89 @@
  <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=220&section=header&text=ABHISHEK%20VAGHELA&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=SOFTWARE%20DEVELOPER%20%7C%20FULL%20STACK%20DEVELOPER&descSize=15&descAlignY=58&animation=fadeIn" width="100%" />
+# ABHISHEK VAGHELA
 
-<a href="https://git.io/typing-svg">
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Building+Modern+Web+Applications;Python+%7C+TypeScript+%7C+JavaScript;Learning+%26+Building+Every+Day" alt="Typing SVG" />
-</a>
+### SOFTWARE DEVELOPER
 
-<br/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=2500&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=Full-Stack+Web+Developer;Python+%7C+TypeScript+%7C+JavaScript;Turning+Ideas+Into+Digital+Solutions;Always+Learning.+Always+Building." />
 
-<a href="https://github.com/abhishek-vaghela">
-<img src="https://komarev.com/ghpvc/?username=abhishek-vaghela&style=for-the-badge&color=blueviolet" />
-</a>
+📍 Gandhinagar, Gujarat, India
+
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github)](https://github.com/abhishek-vaghela)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:abhishek vaghela4141@gmail.com)
 
 </div>
 
 ---
 
-## 👨‍💻 ABOUT ME
+## 👨🏻‍💻 &nbsp; ABOUT ME
 
-```yaml
-name: Abhishek Vaghela
-role: Software Developer
-location: Gandhinagar, Gujarat, India
-education: Computer Engineering
-interests:
-  - Full-Stack Development
-  - Backend Engineering
-  - Database Management
-  - Problem Solving
-currently_learning: Modern Web Technologies
-goal: Building useful and scalable applications
-```
+Computer Engineering student with a passion for software development and modern web technologies. I enjoy building practical applications, designing backend systems, working with databases, and solving real-world problems through code.
+
+- 🎓 **Education:** Computer Engineering
+- 💻 **Focus:** Full-Stack & Backend Development
+- 🧠 **Interests:** Software Architecture, APIs & Database Systems
+- 🚀 **Goal:** Build useful, scalable and impactful applications
+- 🌱 **Currently exploring:** Modern Web Technologies
 
 ---
 
-## ⚡ TECH STACK
+## ⚡ &nbsp; TECHNICAL ARSENAL
 
-<div align="center">
+**01 / Programming Languages**
 
-### Languages
-<img src="https://skillicons.dev/icons?i=python,typescript,javascript,html,css" />
+<img src="https://skillicons.dev/icons?i=python,typescript,javascript" />
 
-### Frontend & Backend
-<img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,express,nestjs" />
+**02 / Frontend Development**
 
-### Database & Infrastructure
+<img src="https://skillicons.dev/icons?i=html,css,react,nextjs" />
+
+**03 / Backend Development**
+
+<img src="https://skillicons.dev/icons?i=nodejs,express,nestjs" />
+
+**04 / Database & Infrastructure**
+
 <img src="https://skillicons.dev/icons?i=postgres,firebase,redis,docker" />
 
-### Development Tools
+**05 / Developer Tools**
+
 <img src="https://skillicons.dev/icons?i=git,github,vscode,vite,npm" />
 
-</div>
+---
+
+## 🚀 &nbsp; SELECTED PROJECTS
+
+### 01. DEBT MANAGER
+**Personal Finance Management Application**
+
+A web application designed to organize money lent and borrowed, manage transactions, and keep financial records in one place.
+
+`REACT / NEXT.JS` &nbsp; `NODE.JS` &nbsp; `EXPRESS.JS` &nbsp; `FIREBASE`
+
+[↗ VIEW PROJECT](YOUR_DEBT_MANAGER_REPOSITORY_URL)
 
 ---
 
-## 🚀 FEATURED PROJECTS
+### 02. OPSMIND
+**Backend & Infrastructure Development**
 
-<div align="center">
+A development project focused on backend architecture, database integration, caching, and containerized infrastructure.
 
-<a href="YOUR_DEBT_MANAGER_REPOSITORY_URL">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=abhishek-vaghela&repo=YOUR_DEBT_MANAGER_REPOSITORY_NAME&theme=tokyonight&hide_border=true" />
-</a>
+`TYPESCRIPT` &nbsp; `NESTJS` &nbsp; `POSTGRESQL` &nbsp; `REDIS` &nbsp; `DOCKER`
 
-<a href="YOUR_OPSMIND_REPOSITORY_URL">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=abhishek-vaghela&repo=YOUR_OPSMIND_REPOSITORY_NAME&theme=tokyonight&hide_border=true" />
-</a>
-
-</div>
-
-**01 — Debt Manager**
-
-A web application for managing money lent and borrowed, tracking transactions, and organizing financial records.
-
-`React / Next.js` `Node.js` `Express.js` `Firebase`
-
-**02 — OpsMind**
-
-A backend and infrastructure-focused development project.
-
-`TypeScript` `NestJS` `PostgreSQL` `Redis` `Docker Compose`
+[↗ VIEW PROJECT](YOUR_OPSMIND_REPOSITORY_URL)
 
 ---
 
-## 📊 GITHUB ANALYTICS
+## 📊 &nbsp; GITHUB ANALYTICS
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=abhishek-vaghela&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
+<img width="48%" src="https://github-readme-stats.vercel.app/api?username=abhishek-vaghela&show_icons=true&theme=tokyonight&hide_border=true" />
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=abhishek-vaghela&layout=compact&theme=tokyonight&hide_border=true" />
+<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=abhishek-vaghela&layout=compact&theme=tokyonight&hide_border=true" />
+
+<br/>
 
 <img width="70%" src="https://streak-stats.demolab.com?user=abhishek-vaghela&theme=tokyonight&hide_border=true" />
 
@@ -96,36 +91,32 @@ A backend and infrastructure-focused development project.
 
 ---
 
-## 🏆 CERTIFICATIONS
+## 🏆 &nbsp; CERTIFICATIONS
 
-<div align="center">
-
-| Certification | Provider |
+| CERTIFICATION | ISSUED BY |
 |:---|:---:|
 | Google Analytics Certification | Google |
 | Google Ads Apps Certification | Google |
 | AWS Cloud Practitioner Essentials | AWS |
 | AI for Business Professionals | HP LIFE |
 
-</div>
-
 ---
 
-## 🤝 CONNECT WITH ME
+## 🤝 &nbsp; LET'S CONNECT
 
 <div align="center">
 
 <a href="https://github.com/abhishek-vaghela">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+<img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github" />
 </a>
 <a href="mailto:abhishek vaghela4141@gmail.com">
-<img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+<img src="https://img.shields.io/badge/EMAIL-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
 </a>
 
 <br/><br/>
 
-### ✨ Building • Learning • Creating
+### BUILDING. LEARNING. EVOLVING.
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=100&section=footer" width="100%" />
+<sub>Thanks for visiting my profile. Have a great day! ✨</sub>
 
 </div>
